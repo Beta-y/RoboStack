@@ -67,9 +67,10 @@ module_XX_name/
 
 - Project scaffold with full directory tree: ✅
 - README.md syllabus: ✅
-- Phase 1 Module 1.1 (Linear Algebra): ✅ README + 3 notebooks + code/tests + theory + references
-- Phase 1 Module 1.2 (Optimization): ✅ README + 3 notebooks + code/tests + theory + references
-- Phase 1 Module 1.3 (C++ for Robotics): ✅ README + 3 notebooks + code/tests + benchmarks + references
+- Phase 1: ✅ Complete (4/4 modules)
+  - Module 1.1 (Linear Algebra): ✅ README + 3 notebooks + code/tests + theory + references
+  - Module 1.2 (Optimization): ✅ README + 3 notebooks + code/tests + theory + references
+  - Module 1.3 (C++ for Robotics): ✅ README + 3 notebooks + code/tests + benchmarks + references
+  - Module 1.4 (Python Prototyping): ✅ README + 3 notebooks + C++/PyBind11 code + tests + references
 - Showcase module (Phase 2.1 PyTorch Core): ✅ README + 3 notebooks + code/tests + references
-- Jupyter Book config + module template: ✅
-- Module content: 🚧 To be developed per module (46 of 50 remaining)
+- Module content: 🚧 To be developed per module (45 of 50 remaining)
