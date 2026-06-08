@@ -81,5 +81,7 @@ module_XX_name/
 - Phase 3.1 (Spatial Motion): ✅ README + 3 notebooks (jupytext-paired) + 2 ref impls (rotation.py + se3.py) + 49 tests + theory + references
 - Phase 3.2 (Forward Kinematics): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls (fk_dh/fk_poe/robot_models) + 42 tests + theory + references
 - Phase 3.3 (Inverse Kinematics): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls (ik_numerical/analytical/solver) + 26 tests + theory + references
-- Phase 3.4 (Jacobian & Singularity): ✅ README + 3 notebooks (jupytext-paired) + 2 ref impls (jacobian_analysis/singularity_detection) + 30 tests + theory + references
-- Module content: 🚧 To be developed per module (37 of 50 remaining)
+- Phase 3.4 (Jacobian & Singularity): ✅ README + 3 notebooks (jupytext-paired) + 2 ref impls + 30 tests + theory + references
+- Phase 3.5 (Redundant DOF): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls (null_space/secondary_tasks/hierarchical_solver) + 21 tests + theory + references
+- Phase 3.6 (Rigid Body Dynamics): placeholder (6 .gitkeep files)
+- Module content: 🚧 To be developed per module (36 of 50 remaining)
