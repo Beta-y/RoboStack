@@ -83,5 +83,6 @@ module_XX_name/
 - Phase 3.3 (Inverse Kinematics): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls (ik_numerical/analytical/solver) + 26 tests + theory + references
 - Phase 3.4 (Jacobian & Singularity): ✅ README + 3 notebooks (jupytext-paired) + 2 ref impls + 30 tests + theory + references
 - Phase 3.5 (Redundant DOF): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls (null_space/secondary_tasks/hierarchical_solver) + 21 tests + theory + references
-- Phase 3.6 (Rigid Body Dynamics): placeholder (6 .gitkeep files)
-- Module content: 🚧 To be developed per module (36 of 50 remaining)
+- Phase 3.6 (Rigid Body Dynamics): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls (dynamics_model + rnea + crba) + 23 tests + theory + references
+- Phase 3: ✅ Complete (6/6 modules)
+- Module content: 🚧 To be developed per module (35 of 50 remaining)
