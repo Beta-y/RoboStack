@@ -73,5 +73,6 @@ module_XX_name/
   - Module 1.3 (C++ for Robotics): ✅ README + 3 notebooks + code/tests + benchmarks + references
   - Module 1.4 (Python Prototyping): ✅ README + 3 notebooks + C++/PyBind11 code + tests + references
 - Phase 2.1 (PyTorch Core): ✅ README + 3 notebooks (jupytext-paired) + code/tests + references
-- Phase 2.2 (Classic Architectures): ✅ README + 3 notebooks (jupytext-paired) + 3 reference implementations + 24 tests + references
-- Module content: 🚧 To be developed per module (44 of 50 remaining)
+- Phase 2.2 (Classic Architectures): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls + 24 tests + references
+- Phase 2.3 (Training Engineering): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls + 9 tests + references
+- Module content: 🚧 To be developed per module (43 of 50 remaining)
