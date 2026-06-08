@@ -16,27 +16,31 @@ RoboStack is a comprehensive, hands-on curriculum for becoming an embodied intel
 
 ## Module Template
 
-When creating new module content, follow this structure:
+When creating new module content, follow this structure. **Not all directories are mandatory** — use the judgement guide below to decide what to fill vs. delete.
+
 ```
 module_XX_name/
-├── README.md              # overview, objectives, prerequisites, estimated hours
-├── theory/
-│   └── lecture_notes.md   # formal math derivations (textbook-style reference)
-├── notebooks/             # ★ Jupyter notebooks — primary teaching medium
+├── README.md              # ★ REQUIRED: overview, objectives, prerequisites, active-learning checklist, time budget
+├── notebooks/             # ★ REQUIRED: Jupyter notebooks — primary teaching medium
 │   ├── 01_theory.ipynb    # interactive theory: formulas + mini-demos + reflection Qs
 │   ├── 02_code_along.ipynb # guided walkthrough: skeleton code + student TODO blocks
-│   ├── 03_exercise.ipynb  # independent practice: problem statement + hidden tests
-│   └── project.ipynb      # (optional) capstone project for the module
-├── practice/              # supplementary exercise specs and starter files
-│   ├── exercise_01/
-│   ├── exercise_02/
-│   └── project/           # with rubric
-├── code/
-│   ├── src/               # reference implementation (Python modules / C++ libs)
-│   └── tests/             # pytest (Python) / GoogleTest (C++)
-└── references/
-    └── papers.md          # required + extended reading
+│   └── 03_exercise.ipynb  # independent practice: problem statement + hidden tests
+├── code/src/              # CONDITIONAL: reference implementation (.py for Python, .cpp for C++)
+├── code/tests/            # CONDITIONAL: pytest or GoogleTest for reference code
+├── theory/                # CONDITIONAL: lecture_notes.md — only if formal math derivations needed
+├── references/            # CONDITIONAL: papers.md — key papers + extended reading list
+└── practice/              # CONDITIONAL: only for C++ modules or project specs not in notebooks
 ```
+
+### Directory Judgement Guide
+
+| Directory | Fill if... | Delete if... |
+|-----------|-----------|--------------|
+| `code/src/` | Reference code can be extracted from notebooks as clean, importable modules | Notebook code is throwaway or too simple to extract |
+| `code/tests/` | Reference code exists and benefits from unit tests | No reference code, or tests are embedded in notebooks |
+| `theory/` | Module involves dense math derivations (linear algebra, dynamics, control proofs) | Notebook 01_theory covers it sufficiently (applied modules like PyTorch) |
+| `references/` | Module has canonical papers worth listing | No significant external references beyond notebook content |
+| `practice/` | Module is C++ based (Phase 3/4/5/10) and needs offline project specs | Python module — notebooks (02_code_along + 03_exercise) already serve this role |
 
 ### Notebook conventions
 - `01_theory.ipynb`: ~40% Markdown (concepts/formulas), ~50% Code (mini-demos), ~10% reflection questions
@@ -63,6 +67,7 @@ module_XX_name/
 
 - Project scaffold with full directory tree: ✅
 - README.md syllabus: ✅
+- Phase 1 Module 1.1 (Linear Algebra): ✅ README + 3 notebooks + code/tests + theory + references
+- Showcase module (Phase 2.1 PyTorch Core): ✅ README + 3 notebooks + code/tests + references
 - Jupyter Book config + module template: ✅
-- Showcase module (Phase 2.1 PyTorch Core): ✅
-- Module content: 🚧 To be developed per module
+- Module content: 🚧 To be developed per module (48 of 50 remaining)
