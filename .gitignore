@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# C++
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Data
+*.log
+*.csv
+
+# Model checkpoints
+*.pt
+*.pth
+*.onnx
+*.trt
+*.engine
+checkpoints/
+
+# Simulation
+*.mjb  # Mujoco binary cache
+
+# Docker
+.docker/
+
+# Secrets
+.env
+*.key
