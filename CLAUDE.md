@@ -75,4 +75,7 @@ module_XX_name/
 - Phase 2.1 (PyTorch Core): ✅ README + 3 notebooks (jupytext-paired) + code/tests + references
 - Phase 2.2 (Classic Architectures): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls + 24 tests + references
 - Phase 2.3 (Training Engineering): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls + 9 tests + references
-- Module content: 🚧 To be developed per module (43 of 50 remaining)
+- Phase 2.4 (Model Deployment): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls + 6 tests + references
+- Phase 2.5 (Generative Models): ✅ README + 3 notebooks (jupytext-paired) + 4 ref impls + 14 tests + references
+- Phase 2: ✅ Complete (5/5 modules)
+- Module content: 🚧 To be developed per module (41 of 50 remaining)
