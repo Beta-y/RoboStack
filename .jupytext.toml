@@ -9,9 +9,3 @@ notebook_metadata_filter = "-all"
 
 # Cell metadata filter
 cell_metadata_filter = "-all"
-
-# Always pair notebooks on save
-default_jupytext_formats = "ipynb,py:percent"
-
-# Auto-sync paired files
-sync_with_notebook = true
