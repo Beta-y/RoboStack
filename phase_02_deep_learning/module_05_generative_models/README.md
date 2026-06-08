@@ -57,7 +57,7 @@
 ### 01_theory 通关标准
 
 - [ ] 能推导 VAE 的 ELBO（不要求完整数学，但知道两项各代表什么）
-- [ ] 能写出 DDPM 的 $x_t = \\sqrt{\\bar{\\alpha}_t}x_0 + \\sqrt{1-\\bar{\\alpha}_t}\\epsilon$ 并解释每项
+- [ ] 能写出 DDPM 的 $x_t = \sqrt{\bar{\alpha}_t}x_0 + \sqrt{1-\bar{\alpha}_t}\epsilon$ 并解释每项
 - [ ] 能画出 DDIM 和 DDPM 采样步数-质量曲线的大致形状
 - [ ] 能对比 Diffusion 的 SDE 路径 vs Flow Matching 的 OT 直线路径
 - [ ] 能列出 Diffusion Policy 和 Flow-based VLA 的代表论文

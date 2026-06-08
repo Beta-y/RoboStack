@@ -53,10 +53,10 @@
 
 ### 02_code_along 通关标准
 
-- [ ] 不看答案，能写出 GN 的更新公式 $\\Delta x = -(J^T J)^{-1} J^T r$
-- [ ] 能说出 LM 中阻尼参数 $\\lambda$ 的作用：$\\lambda \\to 0$ 和 $\\lambda \\to \\infty$ 分别退化成什么
+- [ ] 不看答案，能写出 GN 的更新公式 $\Delta x = -(J^T J)^{-1} J^T r$
+- [ ] 能说出 LM 中阻尼参数 $\lambda$ 的作用：$\lambda \to 0$ 和 $\lambda \to \infty$ 分别退化成什么
 - [ ] 能用 OSQP 求解一个带不等式约束的 QP
-- [ ] 亲手破坏过：用奇异 $J^T J$ 跑 GN（不崩才怪）、调过 LM 的 $\\lambda$ 衰减策略
+- [ ] 亲手破坏过：用奇异 $J^T J$ 跑 GN（不崩才怪）、调过 LM 的 $\lambda$ 衰减策略
 
 ### 03_exercise 通关标准
 

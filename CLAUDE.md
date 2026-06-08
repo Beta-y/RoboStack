@@ -56,7 +56,7 @@ module_XX_name/
 - **Primary teaching medium**: Jupyter notebooks (Jupyter Book for course site)
 - **Languages**: C++17 for real-time control code, Python 3.10+ for prototyping/RL/VLA
 - **C++ in notebooks**: PyBind11/nanobind wrappers or Pinocchio/CasADi Python bindings; not xeus-cling
-- **Math notation**: Use LaTeX in markdown cells and markdown files (MathJax rendering)
+- **Math notation**: Use LaTeX in markdown cells and markdown files (MathJax rendering), "\\" for *.ipynb but "\" for *.md
 - **Code style**: Google C++ Style Guide, PEP 8 for Python
 - **Testing**: GoogleTest (C++), pytest (Python) — all exercises must have passing tests
 - **Simulation**: Mujoco 3.x is the primary physics engine; Isaac Lab for RL training

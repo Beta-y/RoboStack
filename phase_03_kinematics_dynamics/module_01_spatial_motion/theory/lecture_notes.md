@@ -41,11 +41,11 @@ $$\boxed{R = R_z(\psi) \cdot R_y(\theta) \cdot R_x(\phi)} \quad \text{(ZYX 内�
 
 基本旋转矩阵：
 
-$$R_x(\alpha) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & \cos\alpha & -\sin\alpha \\ 0 & \sin\alpha & \cos\alpha \end{bmatrix}$$
+$$R_x(\alpha) = \begin{bmatrix} 1 & 0 & 0 \ 0 & \cos\alpha & -\sin\alpha \ 0 & \sin\alpha & \cos\alpha \end{bmatrix}$$
 
-$$R_y(\beta) = \begin{bmatrix} \cos\beta & 0 & \sin\beta \\ 0 & 1 & 0 \\ -\sin\beta & 0 & \cos\beta \end{bmatrix}$$
+$$R_y(\beta) = \begin{bmatrix} \cos\beta & 0 & \sin\beta \ 0 & 1 & 0 \ -\sin\beta & 0 & \cos\beta \end{bmatrix}$$
 
-$$R_z(\gamma) = \begin{bmatrix} \cos\gamma & -\sin\gamma & 0 \\ \sin\gamma & \cos\gamma & 0 \\ 0 & 0 & 1 \end{bmatrix}$$
+$$R_z(\gamma) = \begin{bmatrix} \cos\gamma & -\sin\gamma & 0 \ \sin\gamma & \cos\gamma & 0 \ 0 & 0 & 1 \end{bmatrix}$$
 
 **内旋 (Intrinsic) vs 外旋 (Extrinsic)**：
 - 内旋 ZYX = 外旋 XYZ（逆序等价）
@@ -71,7 +71,7 @@ $$\boxed{R = I + \sin\theta[\hat{\mathbf{u}}]_\times + (1 - \cos\theta)[\hat{\ma
 
 其中 $[\hat{\mathbf{u}}]_\times$ 是 $\hat{\mathbf{u}}$ 的反对称矩阵：
 
-$$[\hat{\mathbf{u}}]_\times = \begin{bmatrix} 0 & -u_z & u_y \\ u_z & 0 & -u_x \\ -u_y & u_x & 0 \end{bmatrix}$$
+$$[\hat{\mathbf{u}}]_\times = \begin{bmatrix} 0 & -u_z & u_y \ u_z & 0 & -u_x \ -u_y & u_x & 0 \end{bmatrix}$$
 
 **从旋转矩阵提取轴角**：
 $$\theta = \arccos\left(\frac{\text{tr}(R) - 1}{2}\right)$$
@@ -99,7 +99,7 @@ $$q = \left[\cos\frac{\theta}{2},\ \sin\frac{\theta}{2} \cdot \hat{\mathbf{u}}\r
 
 **四元数乘法**（对应旋转复合 $R(q_1 \otimes q_2) = R(q_1)R(q_2)$）：
 
-$$q_1 \otimes q_2 = \begin{bmatrix} w_1 w_2 - \mathbf{v}_1 \cdot \mathbf{v}_2 \\ w_1 \mathbf{v}_2 + w_2 \mathbf{v}_1 + \mathbf{v}_1 \times \mathbf{v}_2 \end{bmatrix}$$
+$$q_1 \otimes q_2 = \begin{bmatrix} w_1 w_2 - \mathbf{v}_1 \cdot \mathbf{v}_2 \ w_1 \mathbf{v}_2 + w_2 \mathbf{v}_1 + \mathbf{v}_1 \times \mathbf{v}_2 \end{bmatrix}$$
 
 **向量旋转**：$v' = q \otimes [0, v] \otimes q^{-1}$
 
@@ -134,18 +134,18 @@ $$\boxed{\text{slerp}(q_0, q_1, t) = \frac{\sin((1-t)\Omega)}{\sin\Omega} q_0 + 
 
 ### 3.1 定义
 
-$$\boxed{SE(3) = \left\{ T = \begin{bmatrix} R & \mathbf{p} \\ \mathbf{0}^\top & 1 \end{bmatrix} \ \middle|\ R \in SO(3),\ \mathbf{p} \in \mathbb{R}^3 \right\}}$$
+$$\boxed{SE(3) = \left\{ T = \begin{bmatrix} R & \mathbf{p} \ \mathbf{0}^\top & 1 \end{bmatrix} \ \middle|\ R \in SO(3),\ \mathbf{p} \in \mathbb{R}^3 \right\}}$$
 
 齐次变换 $T \in SE(3)$ 同时编码旋转和平移。
 
 ### 3.2 基本运算
 
 **逆**：
-$$T^{-1} = \begin{bmatrix} R^\top & -R^\top \mathbf{p} \\ \mathbf{0}^\top & 1 \end{bmatrix}$$
+$$T^{-1} = \begin{bmatrix} R^\top & -R^\top \mathbf{p} \ \mathbf{0}^\top & 1 \end{bmatrix}$$
 
 **复合**：$T_{ac} = T_{ab} \cdot T_{bc}$（标准矩阵乘法）
 
-**点变换**：$\begin{bmatrix} \mathbf{p}' \\ 1 \end{bmatrix} = T \begin{bmatrix} \mathbf{p} \\ 1 \end{bmatrix}$
+**点变换**：$\begin{bmatrix} \mathbf{p}' \ 1 \end{bmatrix} = T \begin{bmatrix} \mathbf{p} \ 1 \end{bmatrix}$
 
 即 $\mathbf{p}' = R\mathbf{p} + \mathbf{t}$
 
@@ -169,7 +169,7 @@ $$\boxed{\mathfrak{so}(3) = \{ [\boldsymbol{\omega}]_\times \mid \boldsymbol{\om
 即所有 3×3 反对称矩阵的集合。
 
 **hat 算子** $\wedge: \mathbb{R}^3 \to \mathfrak{so}(3)$：
-$$\boldsymbol{\omega}^\wedge = [\boldsymbol{\omega}]_\times = \begin{bmatrix} 0 & -\omega_z & \omega_y \\ \omega_z & 0 & -\omega_x \\ -\omega_y & \omega_x & 0 \end{bmatrix}$$
+$$\boldsymbol{\omega}^\wedge = [\boldsymbol{\omega}]_\times = \begin{bmatrix} 0 & -\omega_z & \omega_y \ \omega_z & 0 & -\omega_x \ -\omega_y & \omega_x & 0 \end{bmatrix}$$
 
 **vee 算子** $\vee: \mathfrak{so}(3) \to \mathbb{R}^3$：从反对称矩阵提取 3 向量。
 
@@ -189,26 +189,26 @@ $$[\boldsymbol{\omega}]_\times = \frac{\theta}{2\sin\theta}(R - R^\top) \quad (\
 
 **定义**：
 
-$$\boxed{\mathfrak{se}(3) = \left\{ \boldsymbol{\xi}^\wedge = \begin{bmatrix} [\boldsymbol{\omega}]_\times & \mathbf{v} \\ \mathbf{0}^\top & 0 \end{bmatrix} \ \middle|\ \boldsymbol{\xi} = \begin{bmatrix} \mathbf{v} \\ \boldsymbol{\omega} \end{bmatrix} \in \mathbb{R}^6 \right\}}$$
+$$\boxed{\mathfrak{se}(3) = \left\{ \boldsymbol{\xi}^\wedge = \begin{bmatrix} [\boldsymbol{\omega}]_\times & \mathbf{v} \ \mathbf{0}^\top & 0 \end{bmatrix} \ \middle|\ \boldsymbol{\xi} = \begin{bmatrix} \mathbf{v} \ \boldsymbol{\omega} \end{bmatrix} \in \mathbb{R}^6 \right\}}$$
 
 $\boldsymbol{\xi} = [\mathbf{v}; \boldsymbol{\omega}]$ 称为 **twist**（旋量），在空间系中表示。
 
 ### 4.4 指数映射：se(3) → SE(3)
 
-$$\exp(\boldsymbol{\xi}^\wedge) = \begin{bmatrix} \exp([\boldsymbol{\omega}]_\times) & G(\theta)\mathbf{v} \\ \mathbf{0}^\top & 1 \end{bmatrix}$$
+$$\exp(\boldsymbol{\xi}^\wedge) = \begin{bmatrix} \exp([\boldsymbol{\omega}]_\times) & G(\theta)\mathbf{v} \ \mathbf{0}^\top & 1 \end{bmatrix}$$
 
 其中：
 $$G(\theta) = I + \frac{1-\cos\theta}{\theta^2}[\boldsymbol{\omega}]_\times + \frac{\theta-\sin\theta}{\theta^3}[\boldsymbol{\omega}]_\times^2$$
 
 **特殊情形**：
-- $\theta \approx 0$（纯平移）：$\exp(\boldsymbol{\xi}^\wedge) = \begin{bmatrix} I & \mathbf{v} \\ 0 & 1 \end{bmatrix}$
-- $\mathbf{v} = 0$（纯旋转）：$\exp(\boldsymbol{\xi}^\wedge) = \begin{bmatrix} R & 0 \\ 0 & 1 \end{bmatrix}$
+- $\theta \approx 0$（纯平移）：$\exp(\boldsymbol{\xi}^\wedge) = \begin{bmatrix} I & \mathbf{v} \ 0 & 1 \end{bmatrix}$
+- $\mathbf{v} = 0$（纯旋转）：$\exp(\boldsymbol{\xi}^\wedge) = \begin{bmatrix} R & 0 \ 0 & 1 \end{bmatrix}$
 
 ### 4.5 Adjoint 表示
 
 **Adjoint 映射** Ad$_{T} \in \mathbb{R}^{6 \times 6}$：
 
-$$\boxed{\text{Ad}_T = \begin{bmatrix} R & [\mathbf{p}]_\times R \\ 0 & R \end{bmatrix}}$$
+$$\boxed{\text{Ad}_T = \begin{bmatrix} R & [\mathbf{p}]_\times R \ 0 & R \end{bmatrix}}$$
 
 **重要性质**：$T \cdot \exp(\boldsymbol{\xi}^\wedge) \cdot T^{-1} = \exp((\text{Ad}_T \boldsymbol{\xi})^\wedge)$
 
@@ -249,9 +249,9 @@ $$\boxed{\text{Ad}_T = \begin{bmatrix} R & [\mathbf{p}]_\times R \\ 0 & R \end{b
 $$T_i = \text{Rot}_X(\alpha_{i-1}) \cdot \text{Trans}_X(a_{i-1}) \cdot \text{Rot}_Z(\theta_i) \cdot \text{Trans}_Z(d_i)$$
 
 $$T_i = \begin{bmatrix}
-c\theta_i & -s\theta_i & 0 & a_{i-1} \\
-s\theta_i c\alpha_{i-1} & c\theta_i c\alpha_{i-1} & -s\alpha_{i-1} & -s\alpha_{i-1} d_i \\
-s\theta_i s\alpha_{i-1} & c\theta_i s\alpha_{i-1} & c\alpha_{i-1} & c\alpha_{i-1} d_i \\
+c\theta_i & -s\theta_i & 0 & a_{i-1} \
+s\theta_i c\alpha_{i-1} & c\theta_i c\alpha_{i-1} & -s\alpha_{i-1} & -s\alpha_{i-1} d_i \
+s\theta_i s\alpha_{i-1} & c\theta_i s\alpha_{i-1} & c\alpha_{i-1} & c\alpha_{i-1} d_i \
 0 & 0 & 0 & 1
 \end{bmatrix}$$
 

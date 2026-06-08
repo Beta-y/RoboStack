@@ -57,10 +57,10 @@ POE 用**旋量 (screw)** 描述每个关节的运动，将所有关节的指数
 ### 3.2 旋量轴 (Screw Axis)
 
 **转动关节**（绕轴 $\hat{\omega}$ 通过点 $q$）：
-$$\boxed{S = \begin{bmatrix} q \times \hat{\omega} \\ \hat{\omega} \end{bmatrix}}$$
+$$\boxed{S = \begin{bmatrix} q \times \hat{\omega} \ \hat{\omega} \end{bmatrix}}$$
 
 **平动关节**（沿方向 $\hat{v}$）：
-$$\boxed{S = \begin{bmatrix} \hat{v} \\ \mathbf{0} \end{bmatrix}}$$
+$$\boxed{S = \begin{bmatrix} \hat{v} \ \mathbf{0} \end{bmatrix}}$$
 
 注意事项：
 - 旋量轴 $S$ 在**固定空间系 {s}** 中表达
@@ -93,9 +93,9 @@ $$\boxed{T_{sb}(q) = M \cdot e^{[B_1]q_1} \cdot e^{[B_2]q_2} \cdot \dots \cdot e
 
 对于第 i 个关节（DH 行 $[a_{i-1}, \alpha_{i-1}, d_i, \theta_i]$），在 frame {i-1} 中的局部旋量轴为：
 
-$$\omega_i^{\text{local}} = \text{Rot}_X(\alpha_{i-1}) \cdot \begin{bmatrix} 0 \\ 0 \\ 1 \end{bmatrix} = \begin{bmatrix} 0 \\ -\sin\alpha_{i-1} \\ \cos\alpha_{i-1} \end{bmatrix}$$
+$$\omega_i^{\text{local}} = \text{Rot}_X(\alpha_{i-1}) \cdot \begin{bmatrix} 0 \ 0 \ 1 \end{bmatrix} = \begin{bmatrix} 0 \ -\sin\alpha_{i-1} \ \cos\alpha_{i-1} \end{bmatrix}$$
 
-$$q_i^{\text{local}} = \begin{bmatrix} a_{i-1} \\ 0 \\ 0 \end{bmatrix}$$
+$$q_i^{\text{local}} = \begin{bmatrix} a_{i-1} \ 0 \ 0 \end{bmatrix}$$
 
 然后用 Adjoint 变换到空间系：
 
