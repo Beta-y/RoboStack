@@ -1,0 +1,57 @@
+# RoboStack — Conda Environment
+# Install: conda env create -f environment.yml
+# Update:  conda env update -f environment.yml --prune
+
+name: robostack
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+
+dependencies:
+  # Core Python
+  - python=3.10
+  - pip
+
+  # Scientific Computing
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.7
+  - pandas>=2.0
+  - sympy>=1.12
+
+  # Jupyter Ecosystem
+  - jupyterlab>=4.0
+  - jupyter-book>=1.0
+  - ipywidgets>=8.0
+  - ipympl>=0.9
+  - jupytext>=1.15
+
+  # Deep Learning
+  - pytorch>=2.1
+  - torchvision>=0.16
+  - pytorch-cuda=12.1
+
+  # Robotics Libraries
+  - pinocchio>=3.0
+  - mujoco>=3.0
+
+  # Optimization
+  - casadi>=3.6
+  - osqp>=0.6
+  - cvxpy>=1.4
+
+  # Utilities
+  - tqdm
+  - pyyaml
+  - rich
+  - pytest>=7.0
+
+  # Pip-only packages
+  - pip:
+      - mediapy>=1.2
+      - nbstrip>=0.7
+      - wandb>=0.16
+      - tensorboard>=2.14
+      - gymnasium>=0.29

@@ -1,0 +1,286 @@
+# RoboStack — Table of Contents
+# See: https://jupyterbook.org/en/stable/structure/toc.html
+
+format: jb-book
+root: README
+
+parts:
+  - caption: Phase 1 — 数学与编程基础
+    chapters:
+      - file: phase_01_foundation/module_01_linear_algebra/README
+        sections:
+          - file: phase_01_foundation/module_01_linear_algebra/notebooks/01_theory
+          - file: phase_01_foundation/module_01_linear_algebra/notebooks/02_code_along
+          - file: phase_01_foundation/module_01_linear_algebra/notebooks/03_exercise
+      - file: phase_01_foundation/module_02_optimization/README
+        sections:
+          - file: phase_01_foundation/module_02_optimization/notebooks/01_theory
+          - file: phase_01_foundation/module_02_optimization/notebooks/02_code_along
+          - file: phase_01_foundation/module_02_optimization/notebooks/03_exercise
+      - file: phase_01_foundation/module_03_cpp_robotics/README
+        sections:
+          - file: phase_01_foundation/module_03_cpp_robotics/notebooks/01_theory
+          - file: phase_01_foundation/module_03_cpp_robotics/notebooks/02_code_along
+          - file: phase_01_foundation/module_03_cpp_robotics/notebooks/03_exercise
+      - file: phase_01_foundation/module_04_python_prototyping/README
+        sections:
+          - file: phase_01_foundation/module_04_python_prototyping/notebooks/01_theory
+          - file: phase_01_foundation/module_04_python_prototyping/notebooks/02_code_along
+          - file: phase_01_foundation/module_04_python_prototyping/notebooks/03_exercise
+
+  - caption: Phase 2 — 深度学习与 PyTorch 工程
+    chapters:
+      - file: phase_02_deep_learning/module_01_pytorch_core/README
+        sections:
+          - file: phase_02_deep_learning/module_01_pytorch_core/notebooks/01_theory
+          - file: phase_02_deep_learning/module_01_pytorch_core/notebooks/02_code_along
+          - file: phase_02_deep_learning/module_01_pytorch_core/notebooks/03_exercise
+      - file: phase_02_deep_learning/module_02_classic_architectures/README
+        sections:
+          - file: phase_02_deep_learning/module_02_classic_architectures/notebooks/01_theory
+          - file: phase_02_deep_learning/module_02_classic_architectures/notebooks/02_code_along
+          - file: phase_02_deep_learning/module_02_classic_architectures/notebooks/03_exercise
+      - file: phase_02_deep_learning/module_03_training_engineering/README
+        sections:
+          - file: phase_02_deep_learning/module_03_training_engineering/notebooks/01_theory
+          - file: phase_02_deep_learning/module_03_training_engineering/notebooks/02_code_along
+          - file: phase_02_deep_learning/module_03_training_engineering/notebooks/03_exercise
+      - file: phase_02_deep_learning/module_04_model_deployment/README
+        sections:
+          - file: phase_02_deep_learning/module_04_model_deployment/notebooks/01_theory
+          - file: phase_02_deep_learning/module_04_model_deployment/notebooks/02_code_along
+          - file: phase_02_deep_learning/module_04_model_deployment/notebooks/03_exercise
+      - file: phase_02_deep_learning/module_05_generative_models/README
+        sections:
+          - file: phase_02_deep_learning/module_05_generative_models/notebooks/01_theory
+          - file: phase_02_deep_learning/module_05_generative_models/notebooks/02_code_along
+          - file: phase_02_deep_learning/module_05_generative_models/notebooks/03_exercise
+
+  - caption: Phase 3 — 运动学与动力学
+    chapters:
+      - file: phase_03_kinematics_dynamics/module_01_spatial_motion/README
+        sections:
+          - file: phase_03_kinematics_dynamics/module_01_spatial_motion/notebooks/01_theory
+          - file: phase_03_kinematics_dynamics/module_01_spatial_motion/notebooks/02_code_along
+          - file: phase_03_kinematics_dynamics/module_01_spatial_motion/notebooks/03_exercise
+      - file: phase_03_kinematics_dynamics/module_02_forward_kinematics/README
+        sections:
+          - file: phase_03_kinematics_dynamics/module_02_forward_kinematics/notebooks/01_theory
+          - file: phase_03_kinematics_dynamics/module_02_forward_kinematics/notebooks/02_code_along
+          - file: phase_03_kinematics_dynamics/module_02_forward_kinematics/notebooks/03_exercise
+      - file: phase_03_kinematics_dynamics/module_03_inverse_kinematics/README
+        sections:
+          - file: phase_03_kinematics_dynamics/module_03_inverse_kinematics/notebooks/01_theory
+          - file: phase_03_kinematics_dynamics/module_03_inverse_kinematics/notebooks/02_code_along
+          - file: phase_03_kinematics_dynamics/module_03_inverse_kinematics/notebooks/03_exercise
+      - file: phase_03_kinematics_dynamics/module_04_jacobian_singularity/README
+        sections:
+          - file: phase_03_kinematics_dynamics/module_04_jacobian_singularity/notebooks/01_theory
+          - file: phase_03_kinematics_dynamics/module_04_jacobian_singularity/notebooks/02_code_along
+          - file: phase_03_kinematics_dynamics/module_04_jacobian_singularity/notebooks/03_exercise
+      - file: phase_03_kinematics_dynamics/module_05_redundant_dof/README
+        sections:
+          - file: phase_03_kinematics_dynamics/module_05_redundant_dof/notebooks/01_theory
+          - file: phase_03_kinematics_dynamics/module_05_redundant_dof/notebooks/02_code_along
+          - file: phase_03_kinematics_dynamics/module_05_redundant_dof/notebooks/03_exercise
+      - file: phase_03_kinematics_dynamics/module_06_rigid_body_dynamics/README
+        sections:
+          - file: phase_03_kinematics_dynamics/module_06_rigid_body_dynamics/notebooks/01_theory
+          - file: phase_03_kinematics_dynamics/module_06_rigid_body_dynamics/notebooks/02_code_along
+          - file: phase_03_kinematics_dynamics/module_06_rigid_body_dynamics/notebooks/03_exercise
+
+  - caption: Phase 4 — 运动控制基础
+    chapters:
+      - file: phase_04_motion_control/module_01_trajectory_planning/README
+        sections:
+          - file: phase_04_motion_control/module_01_trajectory_planning/notebooks/01_theory
+          - file: phase_04_motion_control/module_01_trajectory_planning/notebooks/02_code_along
+          - file: phase_04_motion_control/module_01_trajectory_planning/notebooks/03_exercise
+      - file: phase_04_motion_control/module_02_servo_control/README
+        sections:
+          - file: phase_04_motion_control/module_02_servo_control/notebooks/01_theory
+          - file: phase_04_motion_control/module_02_servo_control/notebooks/02_code_along
+          - file: phase_04_motion_control/module_02_servo_control/notebooks/03_exercise
+      - file: phase_04_motion_control/module_03_impedance_control/README
+        sections:
+          - file: phase_04_motion_control/module_03_impedance_control/notebooks/01_theory
+          - file: phase_04_motion_control/module_03_impedance_control/notebooks/02_code_along
+          - file: phase_04_motion_control/module_03_impedance_control/notebooks/03_exercise
+      - file: phase_04_motion_control/module_04_hybrid_force_motion/README
+        sections:
+          - file: phase_04_motion_control/module_04_hybrid_force_motion/notebooks/01_theory
+          - file: phase_04_motion_control/module_04_hybrid_force_motion/notebooks/02_code_along
+          - file: phase_04_motion_control/module_04_hybrid_force_motion/notebooks/03_exercise
+
+  - caption: Phase 5 — 高级控制与全身控制
+    chapters:
+      - file: phase_05_advanced_control/module_01_mpc/README
+        sections:
+          - file: phase_05_advanced_control/module_01_mpc/notebooks/01_theory
+          - file: phase_05_advanced_control/module_01_mpc/notebooks/02_code_along
+          - file: phase_05_advanced_control/module_01_mpc/notebooks/03_exercise
+      - file: phase_05_advanced_control/module_02_wbc/README
+        sections:
+          - file: phase_05_advanced_control/module_02_wbc/notebooks/01_theory
+          - file: phase_05_advanced_control/module_02_wbc/notebooks/02_code_along
+          - file: phase_05_advanced_control/module_02_wbc/notebooks/03_exercise
+      - file: phase_05_advanced_control/module_03_gait_planning/README
+        sections:
+          - file: phase_05_advanced_control/module_03_gait_planning/notebooks/01_theory
+          - file: phase_05_advanced_control/module_03_gait_planning/notebooks/02_code_along
+          - file: phase_05_advanced_control/module_03_gait_planning/notebooks/03_exercise
+      - file: phase_05_advanced_control/module_04_impact_contact/README
+        sections:
+          - file: phase_05_advanced_control/module_04_impact_contact/notebooks/01_theory
+          - file: phase_05_advanced_control/module_04_impact_contact/notebooks/02_code_along
+          - file: phase_05_advanced_control/module_04_impact_contact/notebooks/03_exercise
+
+  - caption: Phase 6 — 状态估计与传感器融合
+    chapters:
+      - file: phase_06_state_estimation/module_01_kalman_filter/README
+        sections:
+          - file: phase_06_state_estimation/module_01_kalman_filter/notebooks/01_theory
+          - file: phase_06_state_estimation/module_01_kalman_filter/notebooks/02_code_along
+          - file: phase_06_state_estimation/module_01_kalman_filter/notebooks/03_exercise
+      - file: phase_06_state_estimation/module_02_sensor_fusion/README
+        sections:
+          - file: phase_06_state_estimation/module_02_sensor_fusion/notebooks/01_theory
+          - file: phase_06_state_estimation/module_02_sensor_fusion/notebooks/02_code_along
+          - file: phase_06_state_estimation/module_02_sensor_fusion/notebooks/03_exercise
+      - file: phase_06_state_estimation/module_03_calibration/README
+        sections:
+          - file: phase_06_state_estimation/module_03_calibration/notebooks/01_theory
+          - file: phase_06_state_estimation/module_03_calibration/notebooks/02_code_along
+          - file: phase_06_state_estimation/module_03_calibration/notebooks/03_exercise
+      - file: phase_06_state_estimation/module_04_robot_vision/README
+        sections:
+          - file: phase_06_state_estimation/module_04_robot_vision/notebooks/01_theory
+          - file: phase_06_state_estimation/module_04_robot_vision/notebooks/02_code_along
+          - file: phase_06_state_estimation/module_04_robot_vision/notebooks/03_exercise
+
+  - caption: Phase 7 — 物理仿真平台深度实践
+    chapters:
+      - file: phase_07_simulation/module_01_engine_comparison/README
+        sections:
+          - file: phase_07_simulation/module_01_engine_comparison/notebooks/01_theory
+          - file: phase_07_simulation/module_01_engine_comparison/notebooks/02_code_along
+          - file: phase_07_simulation/module_01_engine_comparison/notebooks/03_exercise
+      - file: phase_07_simulation/module_02_mujoco_modeling/README
+        sections:
+          - file: phase_07_simulation/module_02_mujoco_modeling/notebooks/01_theory
+          - file: phase_07_simulation/module_02_mujoco_modeling/notebooks/02_code_along
+          - file: phase_07_simulation/module_02_mujoco_modeling/notebooks/03_exercise
+      - file: phase_07_simulation/module_03_mujoco_api/README
+        sections:
+          - file: phase_07_simulation/module_03_mujoco_api/notebooks/01_theory
+          - file: phase_07_simulation/module_03_mujoco_api/notebooks/02_code_along
+          - file: phase_07_simulation/module_03_mujoco_api/notebooks/03_exercise
+      - file: phase_07_simulation/module_04_isaac_ecosystem/README
+        sections:
+          - file: phase_07_simulation/module_04_isaac_ecosystem/notebooks/01_theory
+          - file: phase_07_simulation/module_04_isaac_ecosystem/notebooks/02_code_along
+          - file: phase_07_simulation/module_04_isaac_ecosystem/notebooks/03_exercise
+      - file: phase_07_simulation/module_05_robot_modeling_pipeline/README
+        sections:
+          - file: phase_07_simulation/module_05_robot_modeling_pipeline/notebooks/01_theory
+          - file: phase_07_simulation/module_05_robot_modeling_pipeline/notebooks/02_code_along
+          - file: phase_07_simulation/module_05_robot_modeling_pipeline/notebooks/03_exercise
+      - file: phase_07_simulation/module_06_simulation_perf/README
+        sections:
+          - file: phase_07_simulation/module_06_simulation_perf/notebooks/01_theory
+          - file: phase_07_simulation/module_06_simulation_perf/notebooks/02_code_along
+          - file: phase_07_simulation/module_06_simulation_perf/notebooks/03_exercise
+
+  - caption: Phase 8 — 强化学习与 Sim-to-Real
+    chapters:
+      - file: phase_08_reinforcement_learning/module_01_rl_algorithms/README
+        sections:
+          - file: phase_08_reinforcement_learning/module_01_rl_algorithms/notebooks/01_theory
+          - file: phase_08_reinforcement_learning/module_01_rl_algorithms/notebooks/02_code_along
+          - file: phase_08_reinforcement_learning/module_01_rl_algorithms/notebooks/03_exercise
+      - file: phase_08_reinforcement_learning/module_02_reward_design/README
+        sections:
+          - file: phase_08_reinforcement_learning/module_02_reward_design/notebooks/01_theory
+          - file: phase_08_reinforcement_learning/module_02_reward_design/notebooks/02_code_along
+          - file: phase_08_reinforcement_learning/module_02_reward_design/notebooks/03_exercise
+      - file: phase_08_reinforcement_learning/module_03_domain_randomization/README
+        sections:
+          - file: phase_08_reinforcement_learning/module_03_domain_randomization/notebooks/01_theory
+          - file: phase_08_reinforcement_learning/module_03_domain_randomization/notebooks/02_code_along
+          - file: phase_08_reinforcement_learning/module_03_domain_randomization/notebooks/03_exercise
+      - file: phase_08_reinforcement_learning/module_04_sim_to_real/README
+        sections:
+          - file: phase_08_reinforcement_learning/module_04_sim_to_real/notebooks/01_theory
+          - file: phase_08_reinforcement_learning/module_04_sim_to_real/notebooks/02_code_along
+          - file: phase_08_reinforcement_learning/module_04_sim_to_real/notebooks/03_exercise
+      - file: phase_08_reinforcement_learning/module_05_advanced_rl/README
+        sections:
+          - file: phase_08_reinforcement_learning/module_05_advanced_rl/notebooks/01_theory
+          - file: phase_08_reinforcement_learning/module_05_advanced_rl/notebooks/02_code_along
+          - file: phase_08_reinforcement_learning/module_05_advanced_rl/notebooks/03_exercise
+
+  - caption: Phase 9 — VLA 大模型
+    chapters:
+      - file: phase_09_vla/module_01_vla_fundamentals/README
+        sections:
+          - file: phase_09_vla/module_01_vla_fundamentals/notebooks/01_theory
+          - file: phase_09_vla/module_01_vla_fundamentals/notebooks/02_code_along
+          - file: phase_09_vla/module_01_vla_fundamentals/notebooks/03_exercise
+      - file: phase_09_vla/module_02_classic_vla_models/README
+        sections:
+          - file: phase_09_vla/module_02_classic_vla_models/notebooks/01_theory
+          - file: phase_09_vla/module_02_classic_vla_models/notebooks/02_code_along
+          - file: phase_09_vla/module_02_classic_vla_models/notebooks/03_exercise
+      - file: phase_09_vla/module_03_action_generation/README
+        sections:
+          - file: phase_09_vla/module_03_action_generation/notebooks/01_theory
+          - file: phase_09_vla/module_03_action_generation/notebooks/02_code_along
+          - file: phase_09_vla/module_03_action_generation/notebooks/03_exercise
+      - file: phase_09_vla/module_04_vla_data_training/README
+        sections:
+          - file: phase_09_vla/module_04_vla_data_training/notebooks/01_theory
+          - file: phase_09_vla/module_04_vla_data_training/notebooks/02_code_along
+          - file: phase_09_vla/module_04_vla_data_training/notebooks/03_exercise
+      - file: phase_09_vla/module_05_vla_rl/README
+        sections:
+          - file: phase_09_vla/module_05_vla_rl/notebooks/01_theory
+          - file: phase_09_vla/module_05_vla_rl/notebooks/02_code_along
+          - file: phase_09_vla/module_05_vla_rl/notebooks/03_exercise
+      - file: phase_09_vla/module_06_vla_sim_to_real/README
+        sections:
+          - file: phase_09_vla/module_06_vla_sim_to_real/notebooks/01_theory
+          - file: phase_09_vla/module_06_vla_sim_to_real/notebooks/02_code_along
+          - file: phase_09_vla/module_06_vla_sim_to_real/notebooks/03_exercise
+      - file: phase_09_vla/module_07_vla_deployment/README
+        sections:
+          - file: phase_09_vla/module_07_vla_deployment/notebooks/01_theory
+          - file: phase_09_vla/module_07_vla_deployment/notebooks/02_code_along
+          - file: phase_09_vla/module_07_vla_deployment/notebooks/03_exercise
+      - file: phase_09_vla/module_08_vla_frontiers/README
+        sections:
+          - file: phase_09_vla/module_08_vla_frontiers/notebooks/01_theory
+          - file: phase_09_vla/module_08_vla_frontiers/notebooks/02_code_along
+          - file: phase_09_vla/module_08_vla_frontiers/notebooks/03_exercise
+
+  - caption: Phase 10 — 系统集成与工程落地
+    chapters:
+      - file: phase_10_system_integration/module_01_realtime_os/README
+        sections:
+          - file: phase_10_system_integration/module_01_realtime_os/notebooks/01_theory
+          - file: phase_10_system_integration/module_01_realtime_os/notebooks/02_code_along
+          - file: phase_10_system_integration/module_01_realtime_os/notebooks/03_exercise
+      - file: phase_10_system_integration/module_02_system_architecture/README
+        sections:
+          - file: phase_10_system_integration/module_02_system_architecture/notebooks/01_theory
+          - file: phase_10_system_integration/module_02_system_architecture/notebooks/02_code_along
+          - file: phase_10_system_integration/module_02_system_architecture/notebooks/03_exercise
+      - file: phase_10_system_integration/module_03_debug_visualization/README
+        sections:
+          - file: phase_10_system_integration/module_03_debug_visualization/notebooks/01_theory
+          - file: phase_10_system_integration/module_03_debug_visualization/notebooks/02_code_along
+          - file: phase_10_system_integration/module_03_debug_visualization/notebooks/03_exercise
+      - file: phase_10_system_integration/module_04_capstone/README
+        sections:
+          - file: phase_10_system_integration/module_04_capstone/notebooks/01_theory
+          - file: phase_10_system_integration/module_04_capstone/notebooks/02_code_along
+          - file: phase_10_system_integration/module_04_capstone/notebooks/03_exercise

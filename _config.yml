@@ -1,0 +1,71 @@
+# RoboStack — Jupyter Book Configuration
+# See: https://jupyterbook.org/en/stable/customize/config.html
+
+title: RoboStack — 具身智能规划控制工程师技术栈
+author: RoboStack Contributors
+copyright: "2026"
+logo: ""
+only_build_toc_files: false
+
+# Repository
+repository:
+  url: https://github.com/robostack/robostack
+  path_to_book: .
+  branch: main
+
+# LaTeX
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - deflist
+    - dollarmath
+    - html_admonition
+    - html_image
+    - linkify
+    - replacements
+    - smartquotes
+    - substitution
+    - tasklist
+
+# Execution
+execute:
+  execute_notebooks: cache       # cache for speed; set "force" for full re-run
+  timeout: 600
+  allow_errors: false
+
+# Build
+sphinx:
+  config:
+    html_theme: sphinx_book_theme
+    html_theme_options:
+      show_toc_level: 2
+      repository_url: https://github.com/robostack/robostack
+      use_repository_button: true
+      use_issues_button: true
+      use_edit_page_button: true
+    html_show_copyright: false
+    html_last_updated_fmt: "%Y-%m-%d"
+    mathjax3_config:
+      tex:
+        macros:
+          "SE": "\\mathrm{SE}"
+          "SO": "\\mathrm{SO}"
+          "se": "\\mathfrak{se}"
+          "so": "\\mathfrak{so}"
+          "R": "\\mathbb{R}"
+          "bq": "\\mathbf{q}"
+          "bJ": "\\mathbf{J}"
+          "bM": "\\mathbf{M}"
+          "bC": "\\mathbf{C}"
+          "bg": "\\mathbf{g}"
+          "btau": "\\boldsymbol{\\tau}"
+    suppress_warnings:
+      - "myst.header"
+
+# Launcher buttons
+launch_buttons:
+  notebook_interface: jupyterlab
+  binderhub_url: ""
+  colab_url: https://colab.research.google.com
+  thebe: false

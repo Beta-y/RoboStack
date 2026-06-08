@@ -384,32 +384,45 @@ Phase 10 ████ 系统集成与工程落地           (4 modules, ~2 周)
 
 ## 模块结构规范
 
+> **教学媒介**：RoboStack 以 **Jupyter Notebook** 作为主要教学交付形式。课程站点由 Jupyter Book 构建，各类 notebook 定位如下：
+>
+> | Notebook | 类型 | 说明 |
+> |----------|------|------|
+> | `01_theory.ipynb` | 交互式理论 | 公式推导 + 微型 demo + 思考题（~40/50/10 配比） |
+> | `02_code_along.ipynb` | 跟练 | 教师骨架代码 + 学生 `# TODO` 补全（~20/30/50 配比） |
+> | `03_exercise.ipynb` | 独立练习 | 明确题目 + 隐藏验证 cell（~10/80/10 配比） |
+>
+> C++ 核心模块（Phase 3/4/5/10）通过 PyBind11/Pinocchio Python 绑定在 notebook 中进行原型验证，部署代码保留在 `code/src/`。
+
 每个模块遵循统一目录结构：
 
 ```
 module_XX_name/
 ├── README.md              # 模块概述、学习目标、前置知识、预计学时
 ├── theory/
-│   ├── lecture_notes.md   # 理论讲义（含公式推导、图示）
-│   └── slides/            # 可选的演示文稿
+│   └── lecture_notes.md   # 理论讲义（教科书式公式推导参考）
+├── notebooks/             # ★ Jupyter notebooks — 主要教学媒介
+│   ├── 01_theory.ipynb    # 交互式理论：概念 + 演示 + 反思题
+│   ├── 02_code_along.ipynb # 跟练课：骨架代码 + 学生 TODO 留空
+│   ├── 03_exercise.ipynb  # 独立练习：问题陈述 + 隐藏测试
+│   └── project.ipynb      # (部分模块) 综合项目
 ├── practice/
-│   ├── exercise_01/       # 编程练习 1（含 starter code + 测试用例）
+│   ├── exercise_01/       # 编程练习 starter code + 测试用例
 │   ├── exercise_02/       # 编程练习 2
-│   └── project/           # 模块大作业（含评分标准 Rubric）
+│   └── project/           # 模块大作业含评分 Rubric
 ├── code/
 │   ├── src/               # 参考实现代码
 │   └── tests/             # 单元测试 (GoogleTest / pytest)
 ├── references/
-│   └── papers.md          # 必读论文清单（核心论文 + 拓展阅读）
-├── solutions/             # 习题参考答案（可选）
+│   └── papers.md          # 必读论文清单
 └── data/                  # 示例数据 / 仿真模型文件（如需要）
 ```
 
 ### 学习流程
 
 ```
-理论阅读 → 编程练习 → 模块项目 → Checkpoint Review
-(1-2天)    (2-3天)     (2-4天)     (Phase结束时)
+Notebook 理论 → Notebook 跟练 → Notebook 独立练习 → 模块项目 → Phase Checkpoint
+(交互式阅读+运行)  (补全 TODO)    (独立编程+验证)      (综合)       (Phase 结束时)
 ```
 
 ---
@@ -452,7 +465,9 @@ Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5 → Phase 6 → Phase 7 
 |------|------------|
 | **OS** | Ubuntu 22.04 / 24.04 |
 | **Python** | 3.10+ |
+| **Jupyter** | JupyterLab 4.x + Jupyter Book 1.x（教学交付平台） |
 | **C++** | C++17, GCC 11+ / Clang 16+ |
+| **环境** | 使用 `environment.yml` 创建 conda 环境：`conda env create -f environment.yml` |
 | **CUDA** | 12.x（如需 GPU 训练） |
 | **仿真** | Mujoco 3.x, Isaac Lab, Isaac Sim 4.x |
 | **深度学习** | PyTorch 2.x, TensorRT 10.x |

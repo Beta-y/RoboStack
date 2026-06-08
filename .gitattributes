@@ -1,0 +1,8 @@
+# RoboStack — Git Attributes
+# See CLAUDE.md for the Jupyter notebook workflow
+
+# Jupytext paired scripts — treated as Python for diff/linguist
+*.ipynb.py linguist-language=Python
+
+# Jupyter notebooks — mark as generated (not reviewed in PRs)
+# *.ipynb linguist-generated=true

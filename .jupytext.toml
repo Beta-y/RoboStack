@@ -1,0 +1,17 @@
+# Jupytext configuration for RoboStack
+# See: https://jupytext.readthedocs.io/en/latest/config.html
+
+# Default format: pair .ipynb with .py (percent format) for clean git diffs
+formats = "ipynb,py:percent"
+
+# Notebook metadata filter — strip kernel/environment info in paired .py
+notebook_metadata_filter = "-all"
+
+# Cell metadata filter
+cell_metadata_filter = "-all"
+
+# Always pair notebooks on save
+default_jupytext_formats = "ipynb,py:percent"
+
+# Auto-sync paired files
+sync_with_notebook = true
