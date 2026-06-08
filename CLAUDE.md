@@ -78,4 +78,5 @@ module_XX_name/
 - Phase 2.4 (Model Deployment): ✅ README + 3 notebooks (jupytext-paired) + 3 ref impls + 6 tests + references
 - Phase 2.5 (Generative Models): ✅ README + 3 notebooks (jupytext-paired) + 4 ref impls + 14 tests + references
 - Phase 2: ✅ Complete (5/5 modules)
-- Module content: 🚧 To be developed per module (41 of 50 remaining)
+- Phase 3.1 (Spatial Motion): ✅ README + 3 notebooks (jupytext-paired) + 2 ref impls (rotation.py + se3.py) + 49 tests + theory + references
+- Module content: 🚧 To be developed per module (40 of 50 remaining)
