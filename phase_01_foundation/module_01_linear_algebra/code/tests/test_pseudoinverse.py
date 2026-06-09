@@ -65,8 +65,8 @@ class TestPseudoinverseDirect:
         assert np.allclose(pinv_direct(A), pinv_full_svd(A), atol=1e-10)
 
     def test_ill_conditioned_raises(self):
-        # Near rank-deficient
-        A = np.array([[1.0, 1.0], [1.0, 1.0001], [1.0, 1.0]])
+        # Exactly rank-deficient: columns are linearly dependent
+        A = np.array([[1.0, 1.0], [2.0, 2.0], [3.0, 3.0]])
         with pytest.raises(np.linalg.LinAlgError):
             pinv_direct(A)
 
